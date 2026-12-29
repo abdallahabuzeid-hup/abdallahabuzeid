@@ -7,7 +7,7 @@
 I'm a third-year Public Policy & Information Systems student at Assiut University, learning to turn messy data into dashboards people can actually use.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-mohamed-ba8021369)
-[![Instagram]([https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://www.instagram.com/abdallah_abuzeid0?lqvp=MTh1Zm9uNXRzZm82bw==))]
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abdallah_abuzeid0)
 [![Email](https://img.shields.io/badge/EMAIL-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdallah0abuzeid@gmail.com)
 
 📍 Cairo, Egypt
